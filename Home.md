@@ -6,4 +6,5 @@
 
 ## Changes to file
 1. Winning condition is removed for player to create highscores.
+2. Repeating codes and long codes are removed from main and is made into function, so the functions are called in the main.
 
