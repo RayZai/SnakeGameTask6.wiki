@@ -1,8 +1,8 @@
 # Welcome to the SnakeGame wiki!
 ## Latest feature to file
-1. Main Menu
-2. Special food
-3. Scoreboard
+1. Main Menu by Hans
+2. Special food by Emmanuel
+3. Scoreboard by Raymond
 
 ## Changes to file
 1. Winning condition is removed for player to create highscores.
